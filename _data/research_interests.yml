@@ -2,7 +2,18 @@ contents:
   - title: Mathematical Artificial Intelligence and Data Science
     items:
       - label: 'Topological and geometric data analysis:'
-        body: 'Persistent combinatorial Laplacians, persistent sheaf Laplacian, Local Laplacian, Local path Laplacian, persistent directed flag Laplacian, persistent homology, and geometric representations of data'
+        body:
+        - text: 'Persistent combinatorial Laplacians
+          url: "https://onlinelibrary.wiley.com/doi/full/10.1002/cnm.3376"
+        - text: persistent sheaf Laplacian, 
+          url: "https://pubs.acs.org/jpcbfk/article/129/17/4169/3646325/Persistent-Sheaf-Laplacian-Analysis-of-Protein"
+        - text: Local Laplacian, 
+          url: "https://pubs.acs.org/jcisd8/article/66/18/11767/5421797"
+        - text: Local path Laplacian
+          url: "https://arxiv.org/pdf/2611.41682"
+        - text: persistent directed flag Laplacian
+          url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12020371/"
+        - text: persistent homology
       - label: 'Mathematical representations:'
         body: 'Commutative algebra, knot data analysis, and multiscale differential geometry'
       - label: 'Machine/deep learning:'
