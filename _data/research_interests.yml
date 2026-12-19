@@ -3,7 +3,8 @@ contents:
     items:
       - label: 'Topological and geometric data analysis:'
         body: >-
-          Persistent combinatorial Laplacians, persistent sheaf Laplacian,
+          Persistent combinatorial Laplacians, 
+          [persistent sheaf Laplacian](https://doi.org/10.1021/acs.jpcb.5c01287),
           [Local Laplacian](https://doi.org/10.1021/acs.jcim.6c02460),
           [Local path Laplacian](https://arxiv.org/abs/2612.24693),
           [persistent directed flag Laplacian](https://doi.org/10.1021/acs.jctc.5c00074),
