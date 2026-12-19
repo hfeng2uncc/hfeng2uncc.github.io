@@ -5,8 +5,9 @@ contents:
         body: >-
           Persistent combinatorial Laplacians, persistent sheaf Laplacian,
           [Local Laplacian](https://doi.org/10.1021/acs.jcim.6c02460),
-          [Local path/sheaf Laplacian](https://arxiv.org/abs/2612.24693),
-          persistent directed flag Laplacian, persistent homology, and geometric representations of data
+          [Local path Laplacian](https://arxiv.org/abs/2612.24693),
+          [persistent directed flag Laplacian](https://doi.org/10.1021/acs.jctc.5c00074),
+          Local sheaf Laplacian, persistent homology, and geometric representations of data
       - label: 'Mathematical representations:'
         body: >-
           [Commutative algebra](https://doi.org/10.1021/acs.jcim.5c00940),
