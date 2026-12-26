@@ -61,7 +61,7 @@ nav_order: 2
 18. **Hongsong Feng**, Li Shen, Jian Liu, and Guo-Wei Wei. “Mayer homology learning prediction of protein-ligand binding affinities.” *Journal of Computational Biophysics and Chemistry* 24, no. 2 (2025): 253–266.<br>
     [Published Version](https://doi.org/10.1142/S2737416524500613)
 
-19. Li Shen<sup>*</sup>, **Hongsong Feng**<sup>*</sup>, Fengling Li, Fengchun Lei, Jie Wu, and Guo-Wei Wei. “Knot data analysis using multiscale Gauss link integral.” *Proceedings of the National Academy of Sciences* 121, no. 42 (2024): e2408431121. (*Co-first authors.*)<br>
+19. Li Shen<sup>&#42;</sup>, **Hongsong Feng**<sup>&#42;</sup>, Fengling Li, Fengchun Lei, Jie Wu, and Guo-Wei Wei. “Knot data analysis using multiscale Gauss link integral.” *Proceedings of the National Academy of Sciences* 121, no. 42 (2024): e2408431121.<br>
     [Published Version](https://doi.org/10.1073/pnas.2408431121) · [Preprint](https://arxiv.org/abs/2311.12834)
 
 20. **Hongsong Feng**, Sean Cottrell, Yuta Hozumi, and Guo-Wei Wei. “Multiscale differential geometry learning of networks with applications to single-cell RNA sequencing data.” *Computers in Biology and Medicine* 171 (2024): 108211.<br>
