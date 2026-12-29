@@ -20,3 +20,8 @@ nav_order: 4
 - ICERM Travel Grant, 2023.
 - SIAM Early Career Travel Award, 2022.
 - Outstanding Research Award, Department of Mathematics, University of Alabama, 2020.
+
+### Professional service
+
+- Guest Editor, *Molecules*.
+- Editorial Review Board Member, *Mathematics*.
