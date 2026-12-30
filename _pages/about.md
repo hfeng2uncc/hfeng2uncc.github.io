@@ -5,7 +5,7 @@ permalink: /
 subtitle: |
   Assistant Professor | Department of Mathematics and Statistics, UNC Charlotte
   Office: Fretwell 335G, Charlotte, NC
-  Contact: <a href="mailto:hfeng2@charlotte.edu">hfeng2[at]charlotte[dot]edu</a> | <a href="https://scholar.google.com/citations?hl=en&user=yts2oHQAAAAJ">Google Scholar</a> | <a href="https://github.com/hfeng2uncc">GitHub</a>
+  Contact: <a href="mailto:hfeng2@charlotte.edu">hfeng2@charlotte.edu</a> | <a href="https://scholar.google.com/citations?hl=en&user=yts2oHQAAAAJ">Google Scholar</a> | <a href="https://github.com/hfeng2uncc">GitHub</a>
 research_interests: true
 news: false
 selected_papers: false
